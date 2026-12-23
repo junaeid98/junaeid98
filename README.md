@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm MD JUNAEID 👋
 
-<!--
-**junaeid98/junaeid98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📚 Building learning and utility apps — Japanese N5/N4, quiz, blog and more.
 
-Here are some ideas to get you started:
+## 🚀 Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🇯🇵 **[japanese-n5-n4-app](https://github.com/junaeid98/japanese-n5-n4-app)** — a Japanese learning app for N5/N4 study.
+
+## 🌱 What I'm working on
+
+- 🇯🇵 Japanese language learning tools
+- ❓ Quiz apps
+- 📝 Blog app
+- 📱 Android and web apps
+
+## 💬 Ask me about
+
+Learning apps, Japanese study tools, and building small useful products.
+
+---
+
+⭐ Thanks for visiting my profile!
